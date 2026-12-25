@@ -1,6 +1,9 @@
 # Sabin Gautam
 
-**Data Analyst** from Bhaktapur, Nepal. I clean and analyse data with SQL and Python, and build dashboards and reports in Power BI and Excel. I also build websites with React and Next.js.
+**Data Analyst and Web Developer** from Bhaktapur, Nepal.
+
+- **Data:** I clean and analyse data with SQL and Python, and build dashboards and reports in Power BI and Excel.
+- **Web:** I build websites with React, Next.js and Express.
 
 ## Skills
 
@@ -8,7 +11,7 @@
 
 **Python:** Pandas, NumPy, Matplotlib, Selenium
 
-**Web:** JavaScript, TypeScript, React, Next.js, Express
+**Web development:** JavaScript, TypeScript, React, Next.js, Node.js, Express, HTML, CSS
 
 ## Experience
 
@@ -25,11 +28,21 @@
 
 ## Projects
 
+### Web
+
 | Project | What it is | Built with | Live |
 | --- | --- | --- | --- |
-| Face Recognition Attendance | Attendance from a webcam, built as a college team project | Python, PyTorch, OpenCV | - |
 | [Kathmandu IT Services](https://github.com/Sabingautam1/kathmandu-it-services) | Company website with a blog, careers page and enquiry API | React, Vite, Express | [Visit](https://kathmandu-it-services.vercel.app/) |
 | [New Era Travels](https://github.com/Sabingautam1/new-era-travels) | Nepal treks and tours site with trip filters and itineraries | Next.js, TypeScript | [Visit](https://tours-main.vercel.app/) |
+
+<p>
+  <a href="https://kathmandu-it-services.vercel.app/"><img src="https://raw.githubusercontent.com/Sabingautam1/kathmandu-it-services/main/docs/screenshot.jpg" alt="Kathmandu IT Services home page" width="49%"></a>
+  <a href="https://tours-main.vercel.app/"><img src="https://raw.githubusercontent.com/Sabingautam1/new-era-travels/main/docs/screenshot.jpg" alt="New Era Travels home page" width="49%"></a>
+</p>
+
+### Python and machine learning
+
+**Face Recognition Attendance:** records attendance from a webcam. Built as a college team project with Python, PyTorch and OpenCV.
 
 ## Contact
 
