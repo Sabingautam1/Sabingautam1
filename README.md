@@ -32,10 +32,12 @@
 
 | Project | What it is | Built with | Live |
 | --- | --- | --- | --- |
+| Consultancy AI Module | AI-scored IELTS, PTE and Duolingo practice tests, SOP checks and mock visa interviews for a study-abroad consultancy. Team project, in development | FastAPI, PostgreSQL, JavaScript | [Visit](https://demo-phi-seven-70.vercel.app/) |
 | [Kathmandu IT Services](https://github.com/Sabingautam1/kathmandu-it-services) | Company website with a blog, careers page and enquiry API | React, Vite, Express | [Visit](https://kathmandu-it-services.vercel.app/) |
 | [New Era Travels](https://github.com/Sabingautam1/new-era-travels) | Nepal treks and tours site with trip filters and itineraries | Next.js, TypeScript | [Visit](https://tours-main.vercel.app/) |
 
 <p>
+  <a href="https://demo-phi-seven-70.vercel.app/"><img src="images/consultancy-ai-module.jpg" alt="Consultancy AI Module home page" width="99%"></a>
   <a href="https://kathmandu-it-services.vercel.app/"><img src="https://raw.githubusercontent.com/Sabingautam1/kathmandu-it-services/main/docs/screenshot.jpg" alt="Kathmandu IT Services home page" width="49%"></a>
   <a href="https://tours-main.vercel.app/"><img src="https://raw.githubusercontent.com/Sabingautam1/new-era-travels/main/docs/screenshot.jpg" alt="New Era Travels home page" width="49%"></a>
 </p>
