@@ -33,4 +33,4 @@
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/sabin-gautam-273844233/) · [gautamsabin67@gmail.com](mailto:gautamsabin67@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/gautamsabin/) · [gautamsabin67@gmail.com](mailto:gautamsabin67@gmail.com)
